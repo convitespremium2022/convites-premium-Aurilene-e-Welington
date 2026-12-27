@@ -30,15 +30,15 @@ window.CONFIG = {
   //         Ex.: 55 (Brasil) + 31 (DDD) + 985657116 -> "5531985657116"
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
-    numero: "554398013614",
+    numero: "5588994897535",
     mensagem: "Olá! Confirmo minha presença no casamento de Aurilene e Welington."
   },
 
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
-  mapa: "https://maps.app.goo.gl/yGPpzqrfMuKstzBg7",
-  localizacoes: { cerimonia: "https://maps.app.goo.gl/yGPpzqrfMuKstzBg7", buffet: "https://maps.app.goo.gl/RwBHMQKTFVE6SKrT7" },
+  mapa: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5",
+  localizacoes: { cerimonia: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5", buffet: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5" },
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
